@@ -3,6 +3,8 @@
 
 syntax = "proto2";
 
+package gyp;
+
 option go_package = "github.com/VirusTotal/gyp/pb";
 
 // Rule modifiers.
